@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+### Changed
+
+- Enable metadata column in collection texts.
+
 
 
 ## [4.2.2-granska.2] – 2026-11-26
