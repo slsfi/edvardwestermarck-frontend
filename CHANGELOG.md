@@ -8,9 +8,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.2.2-granska.3] – 2026-12-01
+
 ### Changed
 
-- Enable metadata column in collection texts.
+- Enable metadata column in collection texts. ([beade2b](https://github.com/slsfi/edvardwestermarck-frontend/commit/beade2b609725ceb6285258f8a0f8c31be760594))
 
 
 
@@ -2237,6 +2241,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.2.2-granska.3]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.2-granska.2...4.2.2-granska.3
 [4.2.2-granska.2]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.2-granska.1...4.2.2-granska.2
 [4.2.2-granska.1]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.1-granska.1...4.2.2-granska.1
 [4.2.1-granska.1]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.1.0-granska.1...4.2.1-granska.1
