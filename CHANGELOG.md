@@ -8,15 +8,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.0-granska.1] – 2026-12-18
+
 ### Changed
 
-- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository.
-- Set article ToC level 2 font weight with CSS variable.
-- Nginx: set real IP from trusted upstream proxy.
+- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository. ([4434c5d](https://github.com/slsfi/edvardwestermarck-frontend/commit/4434c5ddc348efd14b12bf787c81cddccc33a35f))
+- Set article ToC level 2 font weight with CSS variable. ([8d860f8](https://github.com/slsfi/edvardwestermarck-frontend/commit/8d860f85466c118ca552f78aec9aee1d0810a819))
+- Nginx: set real IP from trusted upstream proxy. ([9a955a1](https://github.com/slsfi/edvardwestermarck-frontend/commit/9a955a1d875536c022e0f5431e598414e3837922))
 
 ### Removed
 
-- Redundant dateline+byline CSS override.
+- Redundant dateline+byline CSS override. ([31d674a](https://github.com/slsfi/edvardwestermarck-frontend/commit/31d674a2e13fe02f2bb1b458814fb45a0d6e5ce9))
 
 
 
@@ -2322,6 +2326,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.0-granska.1]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.2-granska.3...4.3.0-granska.1
 [4.2.2-granska.3]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.2-granska.2...4.2.2-granska.3
 [4.2.2-granska.2]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.2-granska.1...4.2.2-granska.2
 [4.2.2-granska.1]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.1-granska.1...4.2.2-granska.1
