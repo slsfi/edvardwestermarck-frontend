@@ -439,12 +439,7 @@ page-elastic-search {
 
 page-article {
   --article-blockquote-accent-rgb: 44, 105, 191;
-
-  .article-toc-list {
-    .article-toc-level-2 {
-      font-weight: normal;
-    }
-  }
+  --article-toc-level-2-font-weight: normal;
 }
 
 page-introduction {
