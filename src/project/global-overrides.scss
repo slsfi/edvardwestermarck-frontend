@@ -439,26 +439,13 @@ page-elastic-search {
 
 page-article {
   --article-blockquote-accent-rgb: 44, 105, 191;
-
-  .article-toc-list {
-    .article-toc-level-2 {
-      font-weight: normal;
-    }
-  }
+  --article-toc-level-2-font-weight: normal;
 }
 
 page-introduction {
   div#toc-text {
     ul > li > ul > li > a {
       font-weight: normal;
-    }
-  }
-}
-
-div.tei {
-  hgroup {
-    .byline + .dateline {
-      margin-top: 1em;
     }
   }
 }

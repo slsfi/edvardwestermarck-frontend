@@ -15,6 +15,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 ### Changed
 
 - Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository. ([4434c5d](https://github.com/slsfi/edvardwestermarck-frontend/commit/4434c5ddc348efd14b12bf787c81cddccc33a35f))
+- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository.
+- Set article ToC level 2 font weight with CSS variable. ([8d860f8](https://github.com/slsfi/edvardwestermarck-frontend/commit/8d860f85466c118ca552f78aec9aee1d0810a819))
+
+### Removed
+
+- Redundant dateline+byline CSS override. ([31d674a](https://github.com/slsfi/edvardwestermarck-frontend/commit/31d674a2e13fe02f2bb1b458814fb45a0d6e5ce9))
 
 
 
