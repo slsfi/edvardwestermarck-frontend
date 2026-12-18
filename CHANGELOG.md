@@ -15,7 +15,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 ### Changed
 
 - Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository. ([4434c5d](https://github.com/slsfi/edvardwestermarck-frontend/commit/4434c5ddc348efd14b12bf787c81cddccc33a35f))
-- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository.
 - Set article ToC level 2 font weight with CSS variable. ([8d860f8](https://github.com/slsfi/edvardwestermarck-frontend/commit/8d860f85466c118ca552f78aec9aee1d0810a819))
 - Nginx: set real IP from trusted upstream proxy. ([9a955a1](https://github.com/slsfi/edvardwestermarck-frontend/commit/9a955a1d875536c022e0f5431e598414e3837922))
 
