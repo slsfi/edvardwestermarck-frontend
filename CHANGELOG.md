@@ -12,6 +12,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 - Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository.
 
+### Removed
+
+- Redundant dateline+byline CSS override.
+
 
 
 ## [4.3.0] – 2026-12-18
