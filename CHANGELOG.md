@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+### Fixed
+
+- Fix the Docker Compose syntax for `SSR_RATE_LIMIT_LIMIT` so the production deployment can start with the 60-request limit.
+
 
 
 ## [4.3.1-production.1] – 2026-12-22
