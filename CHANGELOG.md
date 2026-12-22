@@ -8,10 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([b6c8d91](https://github.com/slsfi/edvardwestermarck-frontend/commit/b6c8d9152cab10ce21f0a6cc88b6b6e884725854))
+- Lower SSR rate limit limit to 60 requests per minute. ([e0e10fb](https://github.com/slsfi/edvardwestermarck-frontend/commit/e0e10fbe2e535af97cc2f774a9774e14b6e93dec))
 
 
 
@@ -2166,6 +2170,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.1]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.3.0-production.1...4.3.1-production.1
 [4.3.0-production.1]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.2-production.2...4.3.0-production.1
 [4.2.2-production.2]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.2-production.1...4.2.2-production.2
 [4.2.2-production.1]: https://github.com/slsfi/edvardwestermarck-frontend/compare/4.2.1-production.1...4.2.2-production.1
